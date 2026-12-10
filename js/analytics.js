@@ -1,7 +1,7 @@
 // Visitor analytics. Fill in one or both IDs below to turn tracking on.
 (function () {
     var CONFIG = {
-        GA4_ID: "",        // Google Analytics 4, e.g. "G-XXXXXXXXXX"
+        GA4_ID: "G-G5VLBGXTFX",        // Google Analytics 4, e.g. "G-XXXXXXXXXX"
         GOATCOUNTER: "actbee"    // GoatCounter site code -> actbee.goatcounter.com
     };
 
